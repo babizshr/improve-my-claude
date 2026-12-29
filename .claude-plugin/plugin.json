@@ -1,0 +1,1 @@
+{ "name": "improve-my-claude", "version": "0.1.0", "description": "Weekly scan of your Claude Code sessions: finds wasted tokens, repeated explanations and leaked secrets, then proposes CLAUDE.md, memory and skill fixes you approve." }
